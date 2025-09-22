@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f); /* peach to orange */
+}
+
+.container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  min-height: 50vh;
+  width: 360px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.container:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.6rem;
+}
+
+form p {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #555;
+  text-align: left;
+}
+
+form input {
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  height: 3rem;
+  padding-left: 0.75rem;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+form input:focus {
+  border: 1px solid #ff8c42; /* orange */
+  box-shadow: 0 0 6px rgba(255, 140, 66, 0.4);
+}
+
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+
+.dropdown i {
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #ff7043;
+  transition: transform 0.3s, color 0.3s;
+}
+.dropdown i:hover {
+  color: #ff5722;
+  transform: rotate(180deg);
+}
+
+.select-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #ddd;
+  border-radius: 0.75rem;
+  background: #fafafa;
+}
+.select-container img {
+  width: 30px;
+  height: 20px;
+  border-radius: 4px;
+}
+.select-container select {
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.msg {
+  margin: 1.5rem 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #444;
+}
+
+form button {
+  width: 100%;
+  height: 3rem;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b); /* coral to peach */
+  color: #fff;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+form button:hover {
+  background: linear-gradient(135deg, #ff6a3d, #ff9f68);
+}
